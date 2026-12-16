@@ -1,0 +1,4 @@
+-- WRITE: Return every customer's id and name, in that column order.
+-- Include every customer. Row order does not matter.
+-- Schema: customers(id INTEGER PRIMARY KEY, name VARCHAR NOT NULL, country VARCHAR)
+-- TODO: Write your query below.

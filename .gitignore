@@ -208,6 +208,9 @@ cython_debug/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 
+# Local learner workspace
+/practice/
+
 # Ruff stuff:
 .ruff_cache/
 
