@@ -44,6 +44,10 @@ Dependencies need an initial download; the exercises run offline afterward.
 
 ### Development
 
+GitHub Actions runs lint, formatting checks, and all tests on pushes and pull
+requests using Ubuntu and Python 3.14. You can also start the **Tests** workflow
+manually from the repository's **Actions** tab.
+
 ```bash
 uv run --locked pytest
 uv run --locked ruff check .
