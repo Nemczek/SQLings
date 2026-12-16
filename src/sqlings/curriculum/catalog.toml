@@ -1,0 +1,19 @@
+format_version = 1
+
+[[exercises]]
+id = "select_columns"
+topic = "01_select"
+mode = "write"
+prompt = "Return every customer's id and name, in that column order. Row order does not matter."
+dataset = "shop"
+cases = ["basic", "edge_cases"]
+columns = ["id", "name"]
+
+[[exercises]]
+id = "filter_customers"
+topic = "02_filter"
+mode = "fix"
+prompt = "Return id and name for customers in Poland (country = 'PL'). Row order does not matter."
+dataset = "shop"
+cases = ["basic", "edge_cases"]
+columns = ["id", "name"]
